@@ -20,7 +20,6 @@ def main():
         pygame.display.flip()
         ct = clock.tick(60)
         dt = ct / 1000
-        print(dt)
-
+        
 if __name__ == "__main__":
     main()
